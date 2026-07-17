@@ -1,5 +1,11 @@
-# Experienced Pixel Dungeon
+# Experienced Plus Pixel Dungeon
 
+I started working on this before I discovered infinite pixel dungeon is a thing....
+I HAVE added cleric and the trinkets with multi-levelling support, but I'll update if I want to branch out to my own version of an infinite pixel dungeon.
+
+Go check out [infinite pd](https://github.com/DragonMaster14545/Infinite-Pixel-Dungeon)!
+
+---
 Experienced Pixel Dungeon (Redone) is an open-source pretty grindy traditional roguelike dungeon sandbox with randomized levels, enemies and opportunities to abuse the game, and hundreds of items to collect and grind for. Its based on the [source code of Shattered Pixel Dungeon](https://github.com/00-Evan/shattered-pixel-dungeon), by [00-Evan](https://shatteredpixel.com).
 
 Experienced Pixel Dungeon currently compiles for Android and Desktop platforms. You can find official releases of the game on:
